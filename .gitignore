@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Local development scaffolding: the offline harness, benchmarks and one-off
+# probes. Kept out of the repository by design — nothing the plugin ships at
+# runtime reads from here, and dev/out is tens of megabytes of export fixtures.
+dev/
+
+# Local backups
+*.bak-*
+*.bak
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session archive",
+    "description": "Read-only tools that let the agent search, read, outline, export, and flatten past DeepSeek Harness sessions on this machine, across workspaces. Seven actions behind one tool, two time axes (last activity and creation), and a derived full-text index that answers in milliseconds. Ships a skill that turns a period of history into one anchored timeline. It never writes to session data, nothing leaves the machine, and it can be switched off entirely."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "@huantian/dsh-ht-session-archive",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Read-only agent tools for searching, reading, outlining, exporting, and reconstructing past DeepSeek Harness sessions on this machine, across workspaces.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HuanTian3365/dsh-ht-session-archive.git"
+  },
+  "homepage": "https://github.com/HuanTian3365/dsh-ht-session-archive#readme",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "session",
+    "history",
+    "search",
+    "sqlite",
+    "fts5",
+    "timeline",
+    "skill"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "assets",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "CHANGELOG.md",
+    "README.en.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
