@@ -24,6 +24,8 @@ Install it once and the agent stops hand-rolling a `~/.dsh/sessions` reader ever
 
 `session` accepts a full id, a unique id prefix, or a title substring. An ambiguous reference **returns the candidates instead of guessing**. Several references can be comma-separated, so `read`, `outline`, and `export` work on a batch at once.
 
+`roles` decides what an export contains. The default is conversation text only (`user,assistant`); tool calls and tool output in a markdown export require an explicit `roles: "all"` (or `tool` named in `roles`). `json` and `jsonl` are complete-record formats and are not filtered.
+
 ### Two time axes
 
 "When a session was created" and "when it was last touched" are often different things, so there are two sets of parameters:

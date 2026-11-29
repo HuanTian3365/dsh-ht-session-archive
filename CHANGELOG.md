@@ -2,6 +2,12 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 的结构，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [1.0.1] - 2026-11-29
+
+### 修复
+
+- **`export` 的 markdown 输出现在遵守 `roles`。** 此前 `roles: "user,assistant"` 仍会把全部工具调用与工具输出写进文件——实测同一会话 46 KB 的导出里，绝大部分是工具输出，导致「导出纯对话记录」这件事做不到。默认输出因此变为只含对话正文；要保留工具轨迹请显式传 `roles: "all"`（或把 `tool` 写进 `roles`）。`json` / `jsonl` 作为完整记录格式不受影响。
+
 ## [1.0.0] - 2026-11-29
 
 首个公开版本。一个只读工具 `session_archive`（7 个动作）、一个配置工具、一个随包 skill。

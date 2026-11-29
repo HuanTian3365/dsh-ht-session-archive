@@ -274,6 +274,12 @@ export function renderMarkdown(entry, extracted, roles = { reasoning: false, inj
   for (const item of extracted.entries) {
     if (item.kind === 'reasoning' && !roles.reasoning) continue
     if (item.role === 'user' && item.injected && !roles.injected) continue
+    // `roles` names the roles to include, so a markdown export has to honour it
+    // for tool traffic too — otherwise asking for user+assistant still produced
+    // the full tool transcript. json/jsonl stay unfiltered on purpose: those are
+    // the complete-record formats, markdown is the readable one.
+    if (item.kind === 'tool-call' && !roles.tool) continue
+    if (item.kind === 'tool-result' && !roles.tool) continue
     if (item.turn !== undefined && item.turn !== currentTurn) {
       currentTurn = item.turn
       lines.push('', `## Turn ${currentTurn}`, '')

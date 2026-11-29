@@ -1,6 +1,6 @@
 {
   "name": "@huantian/dsh-ht-session-archive",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Read-only agent tools for searching, reading, outlining, exporting, and reconstructing past DeepSeek Harness sessions on this machine, across workspaces.",
   "license": "MIT",
