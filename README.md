@@ -1,5 +1,12 @@
 # dsh-ht-session-archive
 
+[![npm](https://img.shields.io/npm/v/@huantian%2Fdsh-ht-session-archive?logo=npm&label=npm)](https://www.npmjs.com/package/@huantian/dsh-ht-session-archive)
+[![downloads](https://img.shields.io/npm/dm/@huantian%2Fdsh-ht-session-archive?label=downloads)](https://www.npmjs.com/package/@huantian/dsh-ht-session-archive)
+[![license](https://img.shields.io/npm/l/@huantian%2Fdsh-ht-session-archive)](LICENSE)
+[![release](https://img.shields.io/github/v/release/HuanTian3365/dsh-ht-session-archive?label=release)](https://github.com/HuanTian3365/dsh-ht-session-archive/releases)
+![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-4B32C3)
+[![node](https://img.shields.io/node/v/@huantian%2Fdsh-ht-session-archive)](https://www.npmjs.com/package/@huantian/dsh-ht-session-archive)
+
 给 DSH agent 一套**只读**工具，用来在这台机器上检索、阅读、概要和导出历史会话——跨工作区、跨项目、跨几周前的那次对话。
 
 装一次，agent 就不用每次为了回答「上次那个问题是怎么解决的」而临时手写一个 `~/.dsh/sessions` 读取器。

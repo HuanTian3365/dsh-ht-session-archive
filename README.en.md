@@ -1,5 +1,12 @@
 # dsh-ht-session-archive
 
+[![npm](https://img.shields.io/npm/v/@huantian%2Fdsh-ht-session-archive?logo=npm&label=npm)](https://www.npmjs.com/package/@huantian/dsh-ht-session-archive)
+[![downloads](https://img.shields.io/npm/dm/@huantian%2Fdsh-ht-session-archive?label=downloads)](https://www.npmjs.com/package/@huantian/dsh-ht-session-archive)
+[![license](https://img.shields.io/npm/l/@huantian%2Fdsh-ht-session-archive)](LICENSE)
+[![release](https://img.shields.io/github/v/release/HuanTian3365/dsh-ht-session-archive?label=release)](https://github.com/HuanTian3365/dsh-ht-session-archive/releases)
+![platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-4B32C3)
+[![node](https://img.shields.io/node/v/@huantian%2Fdsh-ht-session-archive)](https://www.npmjs.com/package/@huantian/dsh-ht-session-archive)
+
 Read-only tools that let a DSH agent search, read, outline, and export past sessions on this machine — across workspaces, across projects, and across the conversation you had three weeks ago.
 
 Install it once and the agent stops hand-rolling a `~/.dsh/sessions` reader every time it needs to answer "how did we fix that last time".
