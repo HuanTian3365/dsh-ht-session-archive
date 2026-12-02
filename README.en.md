@@ -210,6 +210,8 @@ finishes and it will answer from the index in milliseconds)
 
 Issues and bug reports: <https://github.com/HuanTian3365/dsh-ht-session-archive/issues>
 
+Implementation notes for maintainers live in [`docs/architecture.en.md`](docs/architecture.en.md) ([中文](docs/architecture.md)).
+
 ---
 
 ## License

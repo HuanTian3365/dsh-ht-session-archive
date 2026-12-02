@@ -213,6 +213,8 @@ finishes and it will answer from the index in milliseconds)
 
 <https://github.com/HuanTian3365/dsh-ht-session-archive/issues>
 
+实现细节与维护者笔记见 [`docs/architecture.md`](docs/architecture.md)（[English](docs/architecture.en.md)）。
+
 ---
 
 ## 许可证
