@@ -2,6 +2,18 @@
 
 本项目遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 的结构，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [1.0.2] - 2026-12-14
+
+### 修复
+
+- **`docs/architecture.en.md` 的断链随本版消失**：1.0.1 及更早的包里，该文档的中文版链接指向不存在的锚点，仓库里已改为指向同目录的 `architecture.md`。
+
+### 文档
+
+- 中英两份 README 按项目 README 规范重排：开头层（标题、徽标、一句话、文档跳转）与正文分节（关于项目、如何开始、如何使用、功能概览、项目授权、赞助作者）。
+- README 里两处真实信息示例换成中性示例（workspace 名、含私人情绪的提问）。
+- 新增 `assets/wechat.png`、`assets/alipay.jpg` 两张赞助二维码，README 用仓库内相对路径引用。
+
 ## [1.0.1] - 2026-11-29
 
 ### 修复
